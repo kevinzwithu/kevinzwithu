@@ -1,38 +1,43 @@
 <div align="center">
 
-# Hi 👋, I'm Kevinz Bright
+## Hi 👋, I'm Kevinz Bright
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=kevinzwithu&label=Profile%20views&color=0e75b6&style=flat" alt="kevinzwithu" /> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kevinzwithu&label=Profile%20views&color=0e75b6&style=flat" alt="kevinzwithu" />
+</p>
 
-I build software, write lyrics, make music, and create small things on the web.
+Software Engineer & Independent Creator
 
 </div>
 
 ---
 
-## About
+I build web applications, explore software engineering, and work on independent creative projects.
 
-I am a full-stack developer working across frontend, backend, DevOps, and product-oriented engineering.
+### About
 
-Most of my professional work happens on GitHub Enterprise, so it is not reflected on this public profile. The repositories here are mainly personal projects, experiments, and selected side work.
+I'm a full-stack software engineer interested in building reliable, maintainable, and user-oriented software.
 
-Some of my more important personal projects are intentionally kept private to protect their users and reduce the risk of misuse. I care more about building things that work quietly and sustainably than making every piece of work public.
+My work spans modern web development, backend architecture, infrastructure, and the engineering practices behind building and maintaining production systems.
 
-I rarely contribute PRs to open-source projects. As code generation and vulnerability discovery become increasingly accessible, I prefer to spend my limited energy on my own small world: building, writing, composing, and maintaining the things I personally care about.
+I enjoy exploring the entire lifecycle of software, from shaping an idea and designing its architecture to implementation, deployment, and continuous improvement.
 
----
+Beyond application development, I'm also interested in system performance, developer tooling, and the small engineering details that make software more reliable and enjoyable to use.
 
-## Creative Work
-
-Outside of software development, I create music, lyrics, games, and visual/layout design work.
-
-- Music Portfolio: <https://kevinz.cn/blog/about/>
-- Lyrics Collection: <https://kevinz.cn/lyricbook/author/1/>
-- Instrumentals & Tuning Projects: <https://kevinz.cn/bag/>
-- Personal Site: <https://kevinz.cn>
+Most of my personal projects are driven by curiosity and a desire to build things that are genuinely useful.
 
 ---
 
-## Contact
+### Creative Work
 
-Email: <me@kevinz.cn>
+Alongside software engineering, I independently create and produce music, write lyrics, and explore visual and interactive design.
+
+[Personal Website](https://kevinz.cn) / [About the Creator](https://kevinz.cn/blog/about/) / [Lyrics & Writing](https://kevinz.cn/lyricbook/author/1/) / [Music Releases](https://kevinz.cn/bag/)
+
+---
+
+### Get in Touch
+
+For professional or creative inquiries:
+
+[me@kevinz.cn](mailto:me@kevinz.cn)
